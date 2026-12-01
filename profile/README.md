@@ -1,6 +1,6 @@
   
 ## OCEAN-KIT : 해양 생태 복원 성과의 시각화 및 공유를 위한 통합 ICT 솔루션
-<img width="1536" height="1024" alt="OCEAN-KIT" src="https://github.com/user-attachments/assets/3321f4dd-a7e9-4db0-8c62-47075c9b8adc" />
+<img width="1536" height="1024" alt="OCEAN-KIT" src="./assets/ocean-kit-cover.png" />
 
 **OCEAN-KIT**는 비영리 사단법인 **오션캠퍼스**의  해양 생태 복원 활동의 현장 기록이 **표준화/자산화되지 않아** 성과가 **신뢰, 후원, 참여 확산**으로 이어지기 어려운 페인 포인트를,  **기록(현장)과 승인/자산화(운영) → 성과 공개(대시보드) → 참여 확산(커뮤니티)** 의 하나로 플로우로 해결한 **3-Application 통합 솔루션**입니다.
 
@@ -10,8 +10,8 @@
 ## Awards
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ef9c7818-53d6-4404-9556-81661799b839" alt="제15회 피우다프로젝트" width="360" />
-  <img src="https://github.com/user-attachments/assets/8cef5bf6-be97-46bc-aafb-a57c507d86c8" alt="정보통신산업진흥원상(최우수상, 1위)" width="360" />
+  <img src="./assets/piuda-project.jpg" alt="제15회 피우다프로젝트" width="360" />
+  <img src="./assets/nipa-grand-prize.jpg" alt="정보통신산업진흥원상(최우수상, 1위)" width="360" />
 </p>
 
 - **수상** : 정보통신산업진흥원상(최우수상, 1위)
@@ -58,7 +58,7 @@
 
 ## Architecture
 
-<img width="3419" height="576" alt="t" src="https://github.com/user-attachments/assets/1cf018a5-03f2-4bb1-bdab-c0f683caae08" />
+<img width="3419" height="576" alt="t" src="./assets/architecture.png" />
 
 <br>
 
